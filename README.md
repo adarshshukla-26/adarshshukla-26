@@ -26,5 +26,5 @@
 
 ## Connect With Me
 
-- LinkedIn: Add your LinkedIn Profile URL here
-- Email: Add your college email address here
+- LinkedIn: www.linkedin.com/in/adarsh-shukla-bb2721430
+- Email: shukladarsh808@gmail.com
